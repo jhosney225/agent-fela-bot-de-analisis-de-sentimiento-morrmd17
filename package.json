@@ -1,0 +1,6 @@
+{
+  "name": "agent-fela-bot-de-analisis-de-sentimiento-morrmd17",
+  "version": "1.0.0",
+  "description": "Proyecto de Fela [Gen17]: bot de analisis de sentimiento de noticias financieras",
+  "main": "index.js"
+}
